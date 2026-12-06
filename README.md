@@ -1,16 +1,99 @@
-# tarus Atölye (`0.0.1`)
+<p align="center">
+  <img src="public/logo.png" alt="tarus Atölye" width="96" />
+</p>
 
-Tamamen **%100 yerel**, açık kaynaklı ve gizlilik odaklı çok amaçlı araç kutusu (macOS, Windows, Android ve iOS uyumlu Tauri 2 altyapısı).
+<h1 align="center">tarus Atölye</h1>
 
-## Modüller
+<p align="center">
+  Dosya dönüştürme, PDF, görsel, çizim, ses, video, metin, veri ve güvenlik araçları — <strong>%100 yerel, bulutsuz</strong>.
+</p>
 
-- **Dönüştür:** Akıllı dosya bırakma (`WebP/PNG/JPEG/ICO/PDF`, `WAV`, `CSV ↔ JSON`) ve masaüstünde FFmpeg ile tam format dönüşümü (`MP4`, `MOV`, `MKV`, `MP3`, `FLAC`, `GIF`).
-- **PDF:** Birleştir, Böl/Sayfa Ayır, Görselden PDF, Sayfa Döndür, Filigran, Çizerek İmza Ekle, Sayfa Sil & Meta Temizle.
-- **Görsel:** Dönüştür & Boyutlandır, Kırp & Döndür, Renk & Filtreler, Bölge Sansürle, Şeffaf İmza Çıkar, Filigran, Ekran Çerçevesi, Birleştir & `2×2`/`3×3` Böl, Renk Paleti & ASCII, Favicon & `.ico`.
-- **Çizim:** Yerleşik yerel **Excalidraw** diyagram ve eskiz düzenleyici.
-- **Ses:** Dalga formlu Kırpma (`Space`, `←/→`, `I/O`), Videodan Ses Çıkar, **Yerel Whisper** Deşifre, Ses Birleştir, Ton Üretici, Mikrofon Kaydı.
-- **Video:** OpenCut zaman çizelgesi kurgusu (sesli `.webm` dışa aktarım + Whisper altyazı), Video Kırp (`In/Out`), Kare Yakala, Ekran Kaydı.
-- **Metin:** **Yerel OPUS-MT Çeviri** (`TR ↔ EN`), **Yerel Whisper** Dikte, Temizleme & Hassas Bilgi Maskeleme, Metin Farkı (`Diff`).
-- **Veri:** JSON Biçimlendir, `CSV ↔ JSON`, Regex Testi, Base64 & URL, Unix Zaman, Renk (`HEX/RGB/HSL`), Birim Dönüştürücü.
-- **Güvenlik:** Şifre Üretici, Tek Seferlik Anahtar (`32–512 bit`, kaydedilmez), UUID v4, Metin/Dosya `SHA-256/512`, JWT Çözümleyici, `jsQR` Kod Okuyucu.
-- **Diğer:** Çevrimdışı QR Kod Üretici (`PNG`/`SVG`), KDV & TR IBAN Doğrulama, Odak Zamanlayıcı, `⌘K` Hızlı Araç Arama.
+<p align="center">
+  <a href="https://github.com/tarusatolye/atolye/releases/latest">
+    <img src="https://img.shields.io/github/v/release/tarusatolye/atolye?style=flat-square&label=s%C3%BCr%C3%BCm&color=f97316" alt="Sürüm" />
+  </a>
+  <img src="https://img.shields.io/badge/platform-macOS%20%C2%B7%20Windows%20%C2%B7%20Android%20%C2%B7%20iOS-18181b?style=flat-square" alt="Platformlar" />
+  <img src="https://img.shields.io/badge/gizlilik-%25100%20yerel-16a34a?style=flat-square" alt="%100 Yerel" />
+  <img src="https://img.shields.io/badge/lisans-MIT-2563eb?style=flat-square" alt="Lisans" />
+</p>
+
+---
+
+## Ne yapar?
+
+**tarus Atölye**, günlük dosya ve medya işlemlerini tek bir masaüstü/mobil uygulamada toplar. Hiçbir dosya harici sunucuya gönderilmez; yapay zekâ destekli ses deşifresi (Whisper) ve çeviri (OPUS-MT) dâhil tüm işlemler doğrudan cihazınızda çalışır.
+
+| Modül | Özellikler |
+| --- | --- |
+| **Dönüştür** | Akıllı sürükle-bırak ile WebP / PNG / JPEG / ICO / PDF, WAV ses, CSV ↔ JSON dönüştürme ve yerel FFmpeg desteği |
+| **PDF Stüdyosu** | Birleştirme, bölme/ayırma, görselden PDF, döndürme, filigran, çizimle imza ekleme, sayfa silme ve metadata temizleme |
+| **Görsel Stüdyosu** | Format/boyut/web optimizasyonu ve EXIF temizliği, kırpma/döndürme/yuvarlatma, filtreler, pikselleştirerek sansürleme, şeffaf imza çıkarıcı, filigran, ekran görüntüsü çerçevesi, birleştirme/ızgara bölme, palet/ASCII ve Favicon/`.ico` |
+| **Çizim** | Yerleşik yerel Excalidraw tuvali |
+| **Ses Stüdyosu** | Dalga formu üzerinde kırpma (`Space`, `←/→`, `I/O`) + fade + WAV dışa aktarım, videodan ses çıkarma, yerel Whisper deşifre, birleştirme, ton üreteci, mikrofon kaydı |
+| **Video Stüdyosu** | Zaman çizelgesi + ses birleştirmeli `.webm` dışa aktarım + Whisper altyazı, In/Out kırpma, kare yakalama, ekran kaydı |
+| **Metin & Çeviri** | Yerel OPUS-MT (`TR ↔ EN`) çeviri, Whisper dikte, metin temizleme/sansür, fark (Diff) karşılaştırma |
+| **Veri & Geliştirici** | JSON biçimlendirme, CSV ↔ JSON, Regex test, Base64/URL, Unix zaman damgası, renk ve birim dönüştürücü |
+| **Güvenlik & Kimlik** | Parola üreteci, geçici anahtar üreteci (`32–512 bit`, asla kaydedilmez), UUID v4, metin/dosya SHA-256/512, JWT çözücü, QR kod okuyucu |
+| **Diğer Araçlar** | Çevrimdışı QR üreteci (`PNG`/`SVG`), KDV ve TR IBAN doğrulama, odak zamanlayıcısı |
+
+- **`⌘K` / `Ctrl+K` Hızlı Arama:** Tüm araçlara anında geçiş.
+- **Akıllı Dosya Bırakma:** Pencereye bırakılan dosyayı türüne göre uygun dönüştürme/işleme aracına yönlendirir.
+- **Otomatik Güncelleme:** GitHub Releases üzerinden imzalı Tauri 2 güncelleyici.
+
+---
+
+## Kurulum
+
+Hazır kurulum paketlerini [**Son Sürüm**](https://github.com/tarusatolye/atolye/releases/latest) sayfasından indirebilirsiniz:
+
+- **macOS (Apple Silicon):** `Atölye_0.0.1_aarch64.dmg`
+- **Windows (x64):** `Atölye_0.0.1_x64-setup.exe`
+
+---
+
+## Komut Satırı (CLI)
+
+Uygulama ikili dosyası temel tanı ve yardım bayraklarını destekler:
+
+| Bayrak | Açıklama |
+| --- | --- |
+| `--help`, `-h` | Kullanım bilgisini yazdırır |
+| `--self-test` | Yerleşik temel doğrulama testini çalıştırır |
+
+---
+
+## Kaynaktan derleme
+
+<details>
+<summary>Gereksinimler ve derleme adımları</summary>
+
+- **Node.js** 20+
+- **Rust** (stable toolchain)
+- **Tauri 2** sistem bağımlılıkları
+
+```bash
+git clone https://github.com/tarusatolye/atolye.git
+cd atolye
+npm install
+
+# Geliştirme sunucusu
+npm run tauri dev
+
+# Tür kontrolü, denetim ve testler
+npm run typecheck
+npm run denetim
+cargo test --manifest-path src-tauri/Cargo.toml --lib
+
+# Üretim paketi
+npm run tauri build
+```
+
+</details>
+
+---
+
+## Notlar ve sınırlar
+
+- Tüm dosya, görsel, PDF, ses, video, çeviri ve güvenlik işlemleri cihaz içinde yürütülür; telemetri veya bulut API çağrısı yapılmaz.
+- Video ve ses format dönüşümlerinde gelişmiş kodekler için sistemde kurulu `ffmpeg` kullanılır (yoksa tarayıcı/yerleşik akışlar devreye girer).
+- İlk yerel Whisper deşifre veya OPUS-MT çeviri kullanımında ilgili model dosyaları yerel önbelleğe indirilir; sonrasında tamamen çevrimdışı çalışır.
