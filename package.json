@@ -1,7 +1,7 @@
 {
   "name": "atolye",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.0.1",
   "description": "Atölye — Yapay zekâ asistanı ve %100 yerel görsel, PDF, geliştirici, metin ve güvenlik araç kutusu",
   "author": "Tarus <yazilim@tarus.tr>",
   "license": "MIT",
@@ -15,17 +15,23 @@
     "tauri": "tauri"
   },
   "dependencies": {
+    "@excalidraw/excalidraw": "^0.18.1",
+    "@huggingface/transformers": "^4.3.2",
     "@tauri-apps/api": "^2.2.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
     "@tauri-apps/plugin-process": "^2.4.0",
     "@tauri-apps/plugin-updater": "^2.14.1",
+    "jsqr": "^1.4.0",
     "lucide-react": "^0.468.0",
     "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@tauri-apps/cli": "^2.2.0",
+    "@types/qrcode": "^1.5.6",
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
     "@vitejs/plugin-react": "^4.3.4",

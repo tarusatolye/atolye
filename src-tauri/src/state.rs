@@ -10,12 +10,7 @@ pub struct AppConfig {
     pub start_at_login: bool,
     pub auto_check_updates: bool,
     pub last_update_check: u64,
-    pub ai_provider: String,
-    pub ai_model: String,
-    pub ollama_url: String,
-    pub openai_key: String,
-    pub gemini_key: String,
-    pub anthropic_key: String,
+    pub whisper_model: String,
     pub voice_lang: String,
 }
 
@@ -27,12 +22,7 @@ impl Default for AppConfig {
             start_at_login: false,
             auto_check_updates: true,
             last_update_check: 0,
-            ai_provider: "ollama".to_string(),
-            ai_model: "llama3.2".to_string(),
-            ollama_url: "http://localhost:11434".to_string(),
-            openai_key: String::new(),
-            gemini_key: String::new(),
-            anthropic_key: String::new(),
+            whisper_model: "onnx-community/whisper-tiny".to_string(),
             voice_lang: "tr-TR".to_string(),
         }
     }

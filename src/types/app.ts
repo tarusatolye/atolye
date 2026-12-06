@@ -1,4 +1,4 @@
-export type AiProvider = "ollama" | "openai" | "gemini" | "anthropic";
+import type { WhisperModelId } from "../services/whisper";
 
 export interface AppConfig {
   language: "tr" | "en";
@@ -6,12 +6,7 @@ export interface AppConfig {
   startAtLogin: boolean;
   autoCheckUpdates: boolean;
   lastUpdateCheck: number;
-  aiProvider: AiProvider;
-  aiModel: string;
-  ollamaUrl: string;
-  openaiKey: string;
-  geminiKey: string;
-  anthropicKey: string;
+  whisperModel: WhisperModelId;
   voiceLang: string;
 }
 
@@ -21,11 +16,6 @@ export const DEFAULT_CONFIG: AppConfig = {
   startAtLogin: false,
   autoCheckUpdates: true,
   lastUpdateCheck: 0,
-  aiProvider: "ollama",
-  aiModel: "llama3.2",
-  ollamaUrl: "http://localhost:11434",
-  openaiKey: "",
-  geminiKey: "",
-  anthropicKey: "",
+  whisperModel: "onnx-community/whisper-tiny",
   voiceLang: "tr-TR",
 };
