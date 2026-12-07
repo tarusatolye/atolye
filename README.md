@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tarusatolye/atolye/releases/latest">
-    <img src="https://img.shields.io/github/v/release/tarusatolye/atolye?style=flat-square&label=s%C3%BCr%C3%BCm&color=f97316" alt="Sürüm" />
+  <a href="https://github.com/tarusatolye/tKit/releases/latest">
+    <img src="https://img.shields.io/github/v/release/tarusatolye/tKit?style=flat-square&label=s%C3%BCr%C3%BCm&color=f97316" alt="Sürüm" />
   </a>
   <img src="https://img.shields.io/badge/platform-macOS%20%C2%B7%20Windows%20%C2%B7%20Android%20%C2%B7%20iOS-18181b?style=flat-square" alt="Platformlar" />
   <img src="https://img.shields.io/badge/gizlilik-%25100%20yerel-16a34a?style=flat-square" alt="%100 Yerel" />
@@ -44,7 +44,7 @@
 
 ## Kurulum
 
-Hazır kurulum paketlerini [**Son Sürüm**](https://github.com/tarusatolye/atolye/releases/latest) sayfasından indirebilirsiniz:
+Hazır kurulum paketlerini [**Son Sürüm**](https://github.com/tarusatolye/tKit/releases/latest) sayfasından indirebilirsiniz:
 
 - **macOS (Apple Silicon):** `atolye_0.0.3_aarch64.dmg`
 - **Windows (x64):** `atolye_0.0.3_x64-setup.exe`
@@ -72,7 +72,7 @@ Uygulama ikili dosyası temel tanı ve yardım bayraklarını destekler:
 - **Tauri 2** sistem bağımlılıkları
 
 ```bash
-git clone https://github.com/tarusatolye/atolye.git
+git clone https://github.com/tarusatolye/tKit.git
 cd atolye
 npm install
 

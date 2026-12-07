@@ -1,7 +1,7 @@
 [package]
 name = "atolye"
-version = "0.0.3"
-description = "Atölye - Yapay zekâ asistanı ve yerel çok amaçlı araç kutusu"
+version = "0.0.4"
+description = "tKit — %100 yerel dosya dönüştürme, PDF, görsel, çizim, ses, video, metin, veri ve güvenlik araçları"
 authors = ["Tarus <yazilim@tarus.tr>"]
 license = "MIT"
 edition = "2021"

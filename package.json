@@ -1,7 +1,7 @@
 {
   "name": "atolye",
   "private": true,
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "tKit — %100 yerel dosya dönüştürme, PDF, görsel, çizim, ses, video, metin, veri ve güvenlik araçları",
   "author": "Tarus <yazilim@tarus.tr>",
   "license": "MIT",

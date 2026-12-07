@@ -34,7 +34,7 @@ import { DEFAULT_CONFIG, type AppConfig } from "./types/app";
 import { checkForUpdate, downloadAndInstall, gunGectiMi, restart, sade, type UpdateState } from "./updater";
 
 const SURUM = "0.0.1";
-const REPO_URL = "https://github.com/tarusatolye/atolye";
+const REPO_URL = "https://github.com/tarusatolye/tKit";
 const SOZLESME_URL = `${REPO_URL}/blob/main/KULLANIM-SOZLESMESI.md`;
 const UCUNCU_TARAF = [
   { ad: "Tauri", lisans: "Apache-2.0 / MIT", url: "https://github.com/tauri-apps/tauri" },
