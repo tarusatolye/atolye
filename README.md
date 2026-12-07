@@ -46,8 +46,8 @@
 
 Hazır kurulum paketlerini [**Son Sürüm**](https://github.com/tarusatolye/tKit/releases/latest) sayfasından indirebilirsiniz:
 
-- **macOS (Apple Silicon):** `atolye_0.0.3_aarch64.dmg`
-- **Windows (x64):** `atolye_0.0.3_x64-setup.exe`
+- **macOS (Apple Silicon):** `tKit_0.0.4_aarch64.dmg`
+- **Windows (x64):** `tKit_0.0.4_x64-setup.exe`
 
 ---
 
