@@ -183,7 +183,7 @@ export const PdfPanel: React.FC<Props> = ({ initialFile }) => {
         outDoc.setTitle("");
         outDoc.setAuthor("");
         outDoc.setSubject("");
-        outDoc.setCreator("tarus Atölye");
+        outDoc.setCreator("tKit");
         downloadBytes(await outDoc.save(), "atolye-temiz.pdf");
         setInfo(`${delSet.size} sayfa silindi, meta veriler temizlendi (${keep.length} sayfa kaldı).`);
       }

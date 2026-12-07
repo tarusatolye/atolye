@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="public/logo.png" alt="tarus Atölye" width="96" />
+  <img src="public/logo.png" alt="tKit" width="96" />
 </p>
 
-<h1 align="center">tarus Atölye</h1>
+<h1 align="center">tKit</h1>
 
 <p align="center">
   Dosya dönüştürme, PDF, görsel, çizim, ses, video, metin, veri ve güvenlik araçları — <strong>%100 yerel, bulutsuz</strong>.
@@ -21,7 +21,7 @@
 
 ## Ne yapar?
 
-**tarus Atölye**, günlük dosya ve medya işlemlerini tek bir masaüstü/mobil uygulamada toplar. Hiçbir dosya harici sunucuya gönderilmez; yapay zekâ destekli ses deşifresi (Whisper) ve çeviri (OPUS-MT) dâhil tüm işlemler doğrudan cihazınızda çalışır.
+**tKit**, günlük dosya ve medya işlemlerini tek bir masaüstü/mobil uygulamada toplar. Hiçbir dosya harici sunucuya gönderilmez; yapay zekâ destekli ses deşifresi (Whisper) ve çeviri (OPUS-MT) dâhil tüm işlemler doğrudan cihazınızda çalışır.
 
 | Modül | Özellikler |
 | --- | --- |
@@ -46,8 +46,8 @@
 
 Hazır kurulum paketlerini [**Son Sürüm**](https://github.com/tarusatolye/atolye/releases/latest) sayfasından indirebilirsiniz:
 
-- **macOS (Apple Silicon):** `Atölye_0.0.1_aarch64.dmg`
-- **Windows (x64):** `Atölye_0.0.1_x64-setup.exe`
+- **macOS (Apple Silicon):** `atolye_0.0.3_aarch64.dmg`
+- **Windows (x64):** `atolye_0.0.3_x64-setup.exe`
 
 ---
 

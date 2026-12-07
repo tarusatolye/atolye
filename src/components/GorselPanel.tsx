@@ -101,7 +101,7 @@ export const GorselPanel: React.FC<Props> = ({ initialFile }) => {
   const [preset, setPreset] = useState("none");
 
   // Watermark
-  const [wmText, setWmText] = useState("tarus Atölye");
+  const [wmText, setWmText] = useState("tKit");
   const [wmOpacity, setWmOpacity] = useState(40);
   const [wmTiled, setWmTiled] = useState(false);
 

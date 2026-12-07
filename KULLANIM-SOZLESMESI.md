@@ -1,11 +1,11 @@
-# tarus Atölye Kullanım Sözleşmesi ve Sorumluluk Reddi
+# tKit Kullanım Sözleşmesi ve Sorumluluk Reddi
 
-Sürüm: 0.0.2 · Son güncelleme: 07.12.2026 · Yayımlayan: tarusatolye (Tarus) · İletişim: yazilim@tarus.tr
+Sürüm: 0.0.3 · Son güncelleme: 07.12.2026 · Yayımlayan: tarusatolye (Tarus) · İletişim: yazilim@tarus.tr
 
 > Bu metin bir taslaktır ve hukuki tavsiye değildir. Yayımlamadan önce bir avukata incelettirmeniz önerilir.
 
 ## 1. Kabul
-tarus Atölye uygulamasını (bundan sonra "Uygulama") indirerek, kurarak veya kullanarak bu sözleşmeyi kabul etmiş olursunuz. Kabul etmiyorsanız Uygulamayı kullanmayın ve kaldırın.
+tKit uygulamasını (bundan sonra "Uygulama") indirerek, kurarak veya kullanarak bu sözleşmeyi kabul etmiş olursunuz. Kabul etmiyorsanız Uygulamayı kullanmayın ve kaldırın.
 
 ## 2. Lisans ve Kullanım Hakkı
 - Uygulama, depodaki `LICENSE` dosyasında belirtilen lisans koşullarıyla sunulur. Bu sözleşme ile `LICENSE` arasında çelişki olursa `LICENSE` geçerlidir.

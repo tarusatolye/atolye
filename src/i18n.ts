@@ -1,7 +1,7 @@
 export type Lang = "tr" | "en";
 
 const TR = {
-  appName: "Atölye",
+  appName: "tKit",
   appDesc: "%100 yerel ve açık kaynaklı PDF, görsel, ses, video, metin, veri ve güvenlik araç kutusu",
   navConvert: "Dönüştür",
   navPdf: "PDF",
@@ -21,7 +21,7 @@ const TR = {
 };
 
 const EN: typeof TR = {
-  appName: "Atölye",
+  appName: "tKit",
   appDesc: "100% local open-source PDF, image, audio, video, text, data and security toolkit",
   navConvert: "Convert",
   navPdf: "PDF",

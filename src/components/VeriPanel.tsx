@@ -24,7 +24,7 @@ const UNIT_OPT = [
 
 export const VeriPanel: React.FC = () => {
   const [tool, setTool] = useState<DataTool | null>(null);
-  const [input, setInput] = useState('{"uygulama":"tarus Atölye","yerel":true,"surum":"0.1.0"}');
+  const [input, setInput] = useState('{"uygulama":"tKit","yerel":true,"surum":"0.1.0"}');
   const [output, setOutput] = useState("");
   const [pattern, setPattern] = useState("[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}");
   const [flags, setFlags] = useState("g");

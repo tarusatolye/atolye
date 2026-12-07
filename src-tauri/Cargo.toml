@@ -1,6 +1,6 @@
 [package]
 name = "atolye"
-version = "0.0.2"
+version = "0.0.3"
 description = "Atölye - Yapay zekâ asistanı ve yerel çok amaçlı araç kutusu"
 authors = ["Tarus <yazilim@tarus.tr>"]
 license = "MIT"
