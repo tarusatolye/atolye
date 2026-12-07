@@ -23,6 +23,10 @@
 
 **tKit**, günlük dosya ve medya işlemlerini tek bir masaüstü/mobil uygulamada toplar. Hiçbir dosya harici sunucuya gönderilmez; yapay zekâ destekli ses deşifresi (Whisper) ve çeviri (OPUS-MT) dâhil tüm işlemler doğrudan cihazınızda çalışır.
 
+<p align="center">
+  <img src="docs/readme/ekran-ana.png" alt="tKit ana penceresi" width="100%" />
+</p>
+
 | Modül | Özellikler |
 | --- | --- |
 | **Dönüştür** | Akıllı sürükle-bırak ile WebP / PNG / JPEG / ICO / PDF, WAV ses, CSV ↔ JSON dönüştürme ve yerel FFmpeg desteği |
