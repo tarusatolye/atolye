@@ -203,8 +203,12 @@ export const App: React.FC = () => {
       uygulama={t(lang, "appName")}
       simge={logo}
       surum={sade(SURUM)}
-      baslikSag={<Dugme gorunum="ikincil" simge={Search} onClick={() => { setCmdOpen(true); setCmdQuery(""); }}>{t(lang, "searchTools")}</Dugme>}
-      yan={<YanMenu ogeler={yanOgeler} aktif={sayfa} onSec={setSayfa} dil={lang} />}
+      yan={
+        <div className="at-yan-wrap">
+          <Dugme gorunum="ikincil" className="at-yan-ara" simge={Search} onClick={() => { setCmdOpen(true); setCmdQuery(""); }}>{t(lang, "searchTools")}</Dugme>
+          <YanMenu ogeler={yanOgeler} aktif={sayfa} onSec={setSayfa} dil={lang} />
+        </div>
+      }
       durum={<span>{t(lang, "privacyNote")}</span>}
     >
       {cmdOpen && (

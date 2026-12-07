@@ -1,7 +1,7 @@
 {
   "name": "atolye",
   "private": true,
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Atölye — Yapay zekâ asistanı ve %100 yerel görsel, PDF, geliştirici, metin ve güvenlik araç kutusu",
   "author": "Tarus <yazilim@tarus.tr>",
   "license": "MIT",

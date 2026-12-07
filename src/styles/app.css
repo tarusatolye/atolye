@@ -238,4 +238,6 @@
 .at-cmd-box { width: 100%; max-width: 520px; }
 .at-timeline-track { display: flex; flex-wrap: wrap; gap: var(--sp-2); padding: var(--sp-2); border-radius: var(--r-sm); background: var(--input-bg); }
 .at-timeline-clip { display: flex; align-items: center; gap: var(--sp-1); }
+.at-yan-wrap { display: flex; flex-direction: column; gap: var(--sp-2); height: 100%; }
+.at-yan-ara { width: 100%; justify-content: flex-start; }
 @media (max-width: 720px) { .at-split-grid { grid-template-columns: 1fr; } .at-text-input { min-width: 0; width: 100%; } }
