@@ -1,25 +1,16 @@
-<p align="center">
-  <img src="public/logo.png" alt="tKit" width="96" />
-</p>
-
-<h1 align="center">tKit</h1>
-
-<p align="center">
-  Dosya dönüştürme, PDF, görsel, çizim, ses, video, metin, veri ve güvenlik araçları — <strong>%100 yerel, bulutsuz</strong>.
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/afis-koyu.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/readme/afis-acik.svg">
+  <img alt="tKit — macOS ve Windows" src="docs/readme/afis-koyu.svg" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://github.com/tarusatolye/tKit/releases/latest">
-    <img src="https://img.shields.io/github/v/release/tarusatolye/tKit?style=flat-square&label=s%C3%BCr%C3%BCm&color=f97316" alt="Sürüm" />
-  </a>
-  <img src="https://img.shields.io/badge/platform-macOS%20%C2%B7%20Windows%20%C2%B7%20Android%20%C2%B7%20iOS-18181b?style=flat-square" alt="Platformlar" />
-  <img src="https://img.shields.io/badge/gizlilik-%25100%20yerel-16a34a?style=flat-square" alt="%100 Yerel" />
-  <img src="https://img.shields.io/badge/lisans-MIT-2563eb?style=flat-square" alt="Lisans" />
+  <a href="LICENSE"><img alt="Lisans: MIT" src="https://img.shields.io/badge/lisans-MIT-c8b89a?style=flat-square&labelColor=0c0b0a"></a>
+  <img alt="Platform: macOS ve Windows" src="https://img.shields.io/badge/platform-macOS%20%C2%B7%20Windows-c8b89a?style=flat-square&labelColor=0c0b0a">
+  <a href="https://github.com/tarusatolye/tKit/releases/latest"><img alt="Son sürüm" src="https://img.shields.io/github/v/release/tarusatolye/tKit?style=flat-square&color=c8b89a&labelColor=0c0b0a&label=s%C3%BCr%C3%BCm"></a>
 </p>
 
----
-
-## Ne yapar?
+### ◢ Ne yapar
 
 **tKit**, günlük dosya ve medya işlemlerini tek bir masaüstü/mobil uygulamada toplar. Hiçbir dosya harici sunucuya gönderilmez; yapay zekâ destekli ses deşifresi (Whisper) ve çeviri (OPUS-MT) dâhil tüm işlemler doğrudan cihazınızda çalışır.
 
@@ -44,18 +35,14 @@
 - **Akıllı Dosya Bırakma:** Pencereye bırakılan dosyayı türüne göre uygun dönüştürme/işleme aracına yönlendirir.
 - **Otomatik Güncelleme:** GitHub Releases üzerinden imzalı Tauri 2 güncelleyici.
 
----
-
-## Kurulum
+### ◢ Kurulum
 
 Hazır kurulum paketlerini [**Son Sürüm**](https://github.com/tarusatolye/tKit/releases/latest) sayfasından indirebilirsiniz:
 
 - **macOS (Apple Silicon):** `tKit_0.0.4_aarch64.dmg`
 - **Windows (x64):** `tKit_0.0.4_x64-setup.exe`
 
----
-
-## Komut Satırı (CLI)
+### ◢ Komut satırı
 
 Uygulama ikili dosyası temel tanı ve yardım bayraklarını destekler:
 
@@ -64,9 +51,7 @@ Uygulama ikili dosyası temel tanı ve yardım bayraklarını destekler:
 | `--help`, `-h` | Kullanım bilgisini yazdırır |
 | `--self-test` | Yerleşik temel doğrulama testini çalıştırır |
 
----
-
-## Kaynaktan derleme
+### ◢ Kaynaktan derleme
 
 <details>
 <summary>Gereksinimler ve derleme adımları</summary>
@@ -77,7 +62,7 @@ Uygulama ikili dosyası temel tanı ve yardım bayraklarını destekler:
 
 ```bash
 git clone https://github.com/tarusatolye/tKit.git
-cd atolye
+cd tKit
 npm install
 
 # Geliştirme sunucusu
@@ -94,10 +79,14 @@ npm run tauri build
 
 </details>
 
----
-
-## Notlar ve sınırlar
+### ◢ Notlar ve sınırlar
 
 - Tüm dosya, görsel, PDF, ses, video, çeviri ve güvenlik işlemleri cihaz içinde yürütülür; telemetri veya bulut API çağrısı yapılmaz.
 - Video ve ses format dönüşümlerinde gelişmiş kodekler için sistemde kurulu `ffmpeg` kullanılır (yoksa tarayıcı/yerleşik akışlar devreye girer).
 - İlk yerel Whisper deşifre veya OPUS-MT çeviri kullanımında ilgili model dosyaları yerel önbelleğe indirilir; sonrasında tamamen çevrimdışı çalışır.
+
+### ◢ Lisans ve atıf
+
+[MIT](LICENSE) © 2026 Tarus. Kullanım koşulları ve sorumluluk reddi: [KULLANIM-SOZLESMESI.md](KULLANIM-SOZLESMESI.md).
+
+<p align="center"><sub><a href="https://tarus.tr">tarus.tr</a> · <a href="mailto:bilgi@tarus.tr">bilgi@tarus.tr</a> · PAFTA 10 · ATÖLYE · ÇARŞAMBA, SAMSUN</sub></p>
