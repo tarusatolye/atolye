@@ -1,6 +1,6 @@
 [package]
 name = "atolye"
-version = "0.0.4"
+version = "0.0.5"
 description = "tKit — %100 yerel dosya dönüştürme, PDF, görsel, çizim, ses, video, metin, veri ve güvenlik araçları"
 authors = ["tarusatolye <yazilim@tarus.tr>"]
 license = "MIT"
